@@ -1,0 +1,6 @@
+- Access and login on FASRC: https://www.rc.fas.harvard.edu/resources/access-and-login/
+- Quickstart guide on FASRC: https://www.rc.fas.harvard.edu/resources/quickstart-guide/
+- Storage options on FASRC: https://www.rc.fas.harvard.edu/resources/cluster-storage/
+- Job submission FASRC: https://www.rc.fas.harvard.edu/resources/running-jobs/
+- Overview of storage options on FASRC: https://www.rc.fas.harvard.edu/resources/cluster-storage/
+- VDI connections on FASRC: https://www.rc.fas.harvard.edu/resources/documentation/virtual-desktop/
