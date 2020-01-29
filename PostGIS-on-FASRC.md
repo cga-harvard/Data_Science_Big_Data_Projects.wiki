@@ -58,6 +58,7 @@ CREATE EXTENSION postgis_topology;
 ```
 Create table partisan(id varchar(255), lat double precision, lon double precision, pid varchar(255), state varchar(255), grp varchar(255));
 ```
+```
 \copy partisan from '$location' delimiter ',' CSV HEADER ;
 ```
 Here $location is of the voter csv file
