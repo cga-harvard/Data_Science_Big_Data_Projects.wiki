@@ -34,6 +34,9 @@ Refer, for more info on VDI connections on FASRC: https://www.rc.fas.harvard.edu
 ```
 ssh $node
 ```
+```
+screen
+```
 - Load Postgis module
 ```
 module load postgis
