@@ -69,6 +69,18 @@ ALTER TABLE partisan ADD COLUMN geom geometry(Point, 4326);
 ```
 UPDATE partisan SET geom = ST_SetSRID(ST_MakePoint(lon, lat), 4326);
 ```
+- Add geohash
+```
+```
+```
+```
+- Create indexes
+```
+Create index US_geom_gix on NY5 using gist(geom);
+```
+```
+Create index US_geohash_gix on NY5 using gist(geohash);
+```
 - Create the result table for example for WY
 ```
 Create table knn_1000_WY (source_id character varying(255), neighbor_id character varying(255), neighbor_pid character varying(255),dist float);
