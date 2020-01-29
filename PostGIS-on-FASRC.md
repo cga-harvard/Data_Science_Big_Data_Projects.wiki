@@ -30,18 +30,25 @@ name for the database: partisandb
 
 Refer, for more info on VDI connections on FASRC: https://www.rc.fas.harvard.edu/resources/documentation/virtual-desktop/
 
-- Once the app is launched login to the node where Postgis has started for e.g. holy7c04503.rc.fas.haravard.edu in the screen shot above
+- Once the app is launched login to the node where Postgis has started for e.g. $node is holy7c04503.rc.fas.haravard.edu in the screen shot above
 ```
-ssh holy7c04503.rc.fas.haravard.edu
+ssh $node
 ```
 - Load Postgis module
 ```
 module load postgis
 ```
-- Connect to Postgis using ($j is the port where Postgis is running for e.g. 9755 in the the screen shot above
+- Connect to Postgis using the command below where $j is the port where Postgis is running for e.g. 9755 in the the screen shot above
 ```
 psql -h localhost -p $j partisandb
 ```
-
-
-
+- You are now connected to the database
+- Once inside the DB activate '\timing' in Postgis
+- Load the voter dataset in the partisandb
+```
+Create table partisan(id varchar(255), lat double precision, lon double precision, pid varchar(255), state varchar(255), grp varchar(255));
+```
+```
+\copy partisan from '$location' delimiter ',' CSV HEADER ;
+```
+Here $location is of the voter csv file
