@@ -1,3 +1,4 @@
+One of the objective of the work is store the merged geotweets from Harvard and University of Salzburg tweet collection on this High Performance Cluster. This will not only make it available for other datascience projects but also enable high performance computing on it.
 
 Please follow the instruction here to upload merged geotweets to Harvard HPC:
 
