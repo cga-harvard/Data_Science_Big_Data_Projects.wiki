@@ -12,15 +12,14 @@
 - A two layer approach:
 - Bottom layer : Geohash index based clustering
 - Top layer: R-tree index based searches
-- Extremely fast: 200,000 distance calculations per second
-- On moderate resources: m4.xlarge EC2 with 300 GB EBS
-- Cost efficient: $175/month
+- Extremely fast: 200,000 distance calculations per second on moderate resources: m4.xlarge EC2 with 300 GB EBS
+
 
 ### Partisan Analysis
 
 - Construct individual levels of partisan exposure at several approximated geographies for each voter in US
 - Performing k-means clustering on a voter dataset of 180 million, with k=1000
-- Solution wrapped as Amazon AMI for easy and fast implementation
+- Solution so far is in form Amazon AMI for easy and fast implementation
    - AMI replicates the entire KNN computation environment on launch
    - User friendly solution with no GIS expertise needed
    - Results stored as PostGIS dumps on S3 in instead of EBS
