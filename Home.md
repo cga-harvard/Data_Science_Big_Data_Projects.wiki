@@ -1,1 +1,1 @@
-Welcome to the GIS_Apps_on_HPC wiki!
+This is wiki page for the big data project on using GIS apps on Harvard's High Performance Cluster (HPC).
