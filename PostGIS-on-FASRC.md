@@ -11,6 +11,15 @@ mv /n/enos_lab/dkakkar/partisan/fasrc /n/home06/$user/fasrc/
 - The apps in the personal ~/fasrc/dev/ folder will show up in the "Develop" menu and under "My Interactive Sessions" once you login to vdi.rc.fas.harvard.edu
 - You can launch the app, and upon successful start of the job, on the dashboard you will  get info on how to connect (see screenshots below)
 
+- Points to note:
+```
+location of the database storage area: /n/scratchlfs02/enos_lab/$user/partisan
+```
+```
+name for the database: partisandb
+```
+- Check boxes for ```Create DB``` and ```Initialize the Database store```
+
 ![image](https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/images/PostGIS_1.png)
 
 ![image](https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/images/PostGIS_2.png)
@@ -20,6 +29,19 @@ mv /n/enos_lab/dkakkar/partisan/fasrc /n/home06/$user/fasrc/
 ![image](https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/images/PostGIS_4.png)
 
 Refer, for more info on VDI connections on FASRC: https://www.rc.fas.harvard.edu/resources/documentation/virtual-desktop/
+
+- Once the app is launched login to the node where Postgis has started for e.g. holy7c04503.rc.fas.haravard.edu in the screen shot above
+```
+ssh holy7c04503.rc.fas.haravard.edu
+```
+- Load Postgis module
+```
+module load postgis
+```
+- Connect to Postgis using ($j is the port where Postgis is running for e.g. 9755 in the the screen shot above
+```
+psql -h localhost -p $j partisandb
+```
 
 
 
