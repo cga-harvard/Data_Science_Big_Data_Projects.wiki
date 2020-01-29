@@ -58,11 +58,17 @@ CREATE EXTENSION postgis_topology;
 ```
 Create table partisan(id varchar(255), lat double precision, lon double precision, pid varchar(255), state varchar(255), grp varchar(255));
 ```
-```
 \copy partisan from '$location' delimiter ',' CSV HEADER ;
 ```
 Here $location is of the voter csv file
-
+- Add geometry to the table
+```
+ ALTER TABLE partisan ADD COLUMN geom geometry(Point, 4326);
+```
+```
+```
+UPDATE partisan SET geom = ST_SetSRID(ST_MakePoint(lon, lat), 4326);
+```
 - Create the result table for example for WY
 ```
 Create table knn_1000_WY (source_id character varying(255), neighbor_id character varying(255), neighbor_pid character varying(255),dist float);
