@@ -47,6 +47,13 @@ psql -h localhost -p $j partisandb
 ```
 - You are now connected to the database
 - Once inside the DB activate '\timing' in Postgis
+- Enable Postgis extension
+```
+CREATE EXTENSION postgis;
+```
+```
+CREATE EXTENSION postgis_topology;
+```
 - Load the voter dataset in the partisandb
 ```
 Create table partisan(id varchar(255), lat double precision, lon double precision, pid varchar(255), state varchar(255), grp varchar(255));
@@ -55,3 +62,9 @@ Create table partisan(id varchar(255), lat double precision, lon double precisio
 \copy partisan from '$location' delimiter ',' CSV HEADER ;
 ```
 Here $location is of the voter csv file
+
+- Create the result table for example for WY
+```
+Create table knn_1000_WY (source_id character varying(255), neighbor_id character varying(255), neighbor_pid character varying(255),dist float);
+```
+-
