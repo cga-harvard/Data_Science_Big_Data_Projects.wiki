@@ -13,8 +13,11 @@ FASRC offers:
 - Storage: 100 GB (Home dir), 4TB+ (Lab storage), 70Gb/node (Local scratch), 2.4PB (Global scratch), 3PB (Persistent Research data)
 - 144 in TOP500 Supercomputers in world
 
+![image](https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/images/Cannon.png)
+
 ### Cluster basics
 
+![image](https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/images/Cluster.png)
 
 
 
