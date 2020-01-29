@@ -63,8 +63,7 @@ Create table partisan(id varchar(255), lat double precision, lon double precisio
 Here $location is of the voter csv file
 - Add geometry to the table
 ```
- ALTER TABLE partisan ADD COLUMN geom geometry(Point, 4326);
-```
+ALTER TABLE partisan ADD COLUMN geom geometry(Point, 4326);
 ```
 ```
 UPDATE partisan SET geom = ST_SetSRID(ST_MakePoint(lon, lat), 4326);
