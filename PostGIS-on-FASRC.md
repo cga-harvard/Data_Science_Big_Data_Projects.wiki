@@ -1,7 +1,8 @@
 Please follow the set of instruction below to launch PostGIS on FASRC:
 
 - Login to FASRC using the login: ssh user@login.rc.fas.harvard.edu
-- Copy folder fasrc from lab directory to your user directory: mv /n/enos_lab/dkakkar/partisan/fasrc /n/home06/$user/fasrc/
+- Copy folder fasrc from lab directory to your user directory:
+``mv /n/enos_lab/dkakkar/partisan/fasrc /n/home06/$user/fasrc/
 - The apps in the personal ~/fasrc/dev/ folder will show up in the "Develop" menu and under "My Interactive Sessions" once you login to  vdi.rc.fas.harvard.edu
 - You can launch the app, and upon successful start of the job, on the dashboard you will  get info on how to connect.
 
