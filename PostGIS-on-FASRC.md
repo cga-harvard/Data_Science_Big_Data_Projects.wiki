@@ -51,9 +51,6 @@ psql -h localhost -p $j partisandb
 ```
 CREATE EXTENSION postgis;
 ```
-```
-CREATE EXTENSION postgis_topology;
-```
 - Load the voter dataset in the partisandb
 ```
 Create table partisan(id varchar(255), lat double precision, lon double precision, pid varchar(255), state varchar(255), grp varchar(255));
