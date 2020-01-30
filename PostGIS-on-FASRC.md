@@ -52,5 +52,4 @@ psql -h localhost -p $j partisandb
 ```
 CREATE EXTENSION postgis;
 ```
-- Load the voter dataset in the partisandb
-```
+
