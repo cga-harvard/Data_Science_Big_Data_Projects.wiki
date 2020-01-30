@@ -1,0 +1,10 @@
+* Installing ArcGIS Enterprise which consists of:
+  * ArcGIS Enterprise Portal
+  * ArcGIS Server
+  * ArcGIS Data Store
+* Exploring other possible use cases such as:
+  * Disease Surveillance 
+  * Global Internet access mapping
+  * National Water Model 
+  * EPA Air Quality Modeling
+* Buying paid infrastructure on FASRC for hosted apps
