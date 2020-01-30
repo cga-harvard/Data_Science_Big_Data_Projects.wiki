@@ -9,4 +9,4 @@
   * EPA Air Quality Modeling
 * Buying paid infrastructure on FASRC for hosted apps
 
-![image](https://github.com/cga-harvard/GIS_Apps_on_HPC/tree/master/images)
+![image](https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/images/ArcGIS_enterprise.png)
