@@ -6,6 +6,8 @@
   - Geohash based KNN
   - Index-based Search
 
+![image](https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/images/KNN.png)
+
 ### Geohash Clustering with KNN search
 
 - Combining two popular spatial index for best results: Geohash and R-tree
@@ -14,6 +16,7 @@
 - Top layer: R-tree index based searches
 - Extremely fast: 200,000 distance calculations per second on moderate resources: m4.xlarge EC2 with 300 GB EBS
 
+![image](https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/images/Geohash.png)
 
 ### Partisan Analysis
 
