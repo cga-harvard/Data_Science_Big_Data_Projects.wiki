@@ -13,12 +13,9 @@ mv /n/enos_lab/dkakkar/partisan/fasrc /n/home06/$user/fasrc/
 
 - Points to note:
 ```
-location of the database storage area: /n/scratchlfs02/enos_lab/$user/partisan
+location of the database storage area: /n/scratchlfs02/enos_lab/$USER/$SLURM_JOB_ID
 ```
-```
-name for the database: partisandb
-```
-- Check boxes for ```Create DB``` and ```Initialize the Database store```
+- UnCheck boxes for ```Create DB``` and  check box ```Initialize the Database store```
 
 ![image](https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/images/PostGIS_1.png)
 
