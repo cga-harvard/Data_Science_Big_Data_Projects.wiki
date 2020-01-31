@@ -4,6 +4,6 @@
      ```
      /n/scratchlfs02/enos_lab/$USER/$SLURM_JOB_ID
      ```
-  * check box: Initialize the Database store
-  * uncheck box: Create DB (as we will restore the database from dumps)
+  * Check box: Initialize the Database store
+  * Uncheck box: Create DB (as we will restore the database from dumps)
   
