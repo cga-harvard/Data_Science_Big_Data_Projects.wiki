@@ -8,5 +8,6 @@
   * Uncheck box: Create DB (as we will restore the database from dumps)
 * Restore the database from dump file
 ```
+pg_restore -j 9437 -d usvotersdb -h  /n/scracthlfs02/enos_lab/$USER/usvotersdb.pgsql
 ```
   
