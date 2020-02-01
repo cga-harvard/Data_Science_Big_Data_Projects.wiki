@@ -39,7 +39,9 @@ screen
 module load postgis
 ```
 - Load the partisan database from the dumps
-
+```
+pg_restore -j 9437 -d usvotersdb -h  /n/scracthlfs02/enos_lab/$USER/usvotersdb.pgsql
+```
 - Connect to postgis using the command below where $j is the port where Postgis is running for e.g. 9755 in the the screen shot above
 ```
 psql -h localhost -p $j partisandb
