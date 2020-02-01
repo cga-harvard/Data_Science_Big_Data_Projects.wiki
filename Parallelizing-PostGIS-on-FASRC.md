@@ -6,4 +6,7 @@
      ```
   * Check box: Initialize the Database store
   * Uncheck box: Create DB (as we will restore the database from dumps)
+* Restore the database from dump file
+```
+```
   
