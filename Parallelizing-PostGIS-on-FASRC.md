@@ -14,7 +14,7 @@ cp /n/holyscratch01/enos_lab/dkakkar/partisan /n/holyscratch01/enos_lab/$USER/pa
 ```
 - Load the partisan database from the dumps
 ```
-pg_restore -j $port -d usvotersdb -h  /n/holyscatch01/enos_lab/$USER/partisan/usvotersdbcompressed.pgsql
+pg_restore -j $port -d usvotersdb -h localhost /n/holyscatch01/enos_lab/$USER/partisan/usvotersdbcompressed.pgsql
 ```
 
 - You can create multiple postgis instances running in parallel in this way which are restored from the same db dump file
