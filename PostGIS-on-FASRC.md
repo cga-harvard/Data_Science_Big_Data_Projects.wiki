@@ -16,6 +16,12 @@ mv /n/enos_lab/dkakkar/partisan/fasrc /n/home06/$user/fasrc/
 location of the database storage area: /n/scratchlfs02/enos_lab/$USER/$SLURM_JOB_ID
 ```
 - Check boxes for ```Create DB``` and  check box ```Initialize the Database store```
+```
+name for the database: usvotersdb
+```
+```
+location of the database storage area: /n/scratchlfs02/enos_lab/$USER/$SLURM_JOB_ID
+```
 
 ![image](https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/images/PostGIS_1.png)
 
@@ -40,7 +46,7 @@ module load postgis
 ```
 - Load the partisan database from the dumps
 ```
-pg_restore -j 9437 -d usvotersdb -h  /n/scracthlfs02/enos_lab/$USER/usvotersdb.pgsql
+pg_restore -j 9437 -d usvotersdb -h  /n/scracthlfs02/enos_lab/$USER/usvotersdbcompressed.pgsql
 ```
 - Connect to postgis using the command below where $j is the port where Postgis is running for e.g. 9755 in the the screen shot above
 ```
