@@ -1,5 +1,14 @@
 * Launch PostGIS using instructions here: https://github.com/cga-harvard/GIS_Apps_on_HPC/wiki/PostGIS-on-FASRC
 * Once the db is restored run the KNN script using:
+- Change the state name using:
+```
+vi /n/holyscratch01/enos_lab/dkakkar/partisan/knn.sql
+:%s/search_string/replacement_string/g
+```
+- Then run the knn script for the relevant state
 ```
 psql -h localhost -p $port -d usvotersdb -f /n/holyscratch01/enos_lab/dkakkar/partisan/knn.sql
 ```
+- Launch parallel Postgis instances using the instructions here:
+- Repeat the process for running knn for another state
+- This way multiple PostGis instances will run individual states parallely
