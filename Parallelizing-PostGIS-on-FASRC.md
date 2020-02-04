@@ -1,4 +1,4 @@
-* Launching multiple instances of PostGIS
+- Launching multiple instances of PostGIS
   * Go to the app launch page
   * Change the location of the database storage area to a new folder: 
      ```
@@ -8,9 +8,13 @@
   * Check box: Create DB (as we will restore the database from dumps)
     name for the database:usvotersdb 
 
-* Restore the database from dump file
+- Copy the dumps to your user directory
 ```
-pg_restore -j 9437 -d usvotersdb -h localhost /n/holyscatch01/enos_lab/$USER/usvotersdbcompressed.pgsql
+cp /n/holyscratch01/enos_lab/dkakkar/partisan /n/holyscratch01/enos_lab/$USER/partisan
+```
+- Load the partisan database from the dumps
+```
+pg_restore -j 9437 -d usvotersdb -h  /n/holyscatch01/enos_lab/$USER/partisan/usvotersdbcompressed.pgsql
 ```
 
-* You can create multiple postgis instances running in parallel in this way which are restored from the same db dump file
+- You can create multiple postgis instances running in parallel in this way which are restored from the same db dump file
