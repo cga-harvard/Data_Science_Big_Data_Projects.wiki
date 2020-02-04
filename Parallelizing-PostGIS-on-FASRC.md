@@ -12,4 +12,5 @@
 ```
 pg_restore -j 9437 -d usvotersdb -h localhost /n/scracthlfs02/enos_lab/$USER/usvotersdbcompressed.pgsql
 ```
-  
+
+* You can create multiple postgis instances running in parallel in this way which are restored from the same db dump file
