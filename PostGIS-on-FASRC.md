@@ -50,7 +50,7 @@ cp /n/holyscratch01/enos_lab/dkakkar/partisan /n/holyscratch01/enos_lab/$USER/pa
 ```
 - Load the partisan database from the dumps
 ```
-time pg_restore -h localhost -j 8 -p $port -d usvotersdb /n/holyscratch01/enos_lab/$user/partisan/usvotersdbcompressed.pgsql
+time pg_restore -j 8 -h localhost -j 8 -p $port -d usvotersdb /n/holyscratch01/enos_lab/$user/partisan/usvotersdbcompressed.pgsql
 ```
 - Connect to postgis using the command below where $j is the port where Postgis is running for e.g. 9755 in the the screen shot above
 ```
