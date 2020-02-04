@@ -5,7 +5,7 @@
 vi /n/holyscratch01/enos_lab/dkakkar/partisan/knn.sql
 ```
 ```
-:%s/search_string/replacement_string/g
+:%s/$current_state/$new_state/g
 ```
 - Then run the knn script for the relevant state
 ```
