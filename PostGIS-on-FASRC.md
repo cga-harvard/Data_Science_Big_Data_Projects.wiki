@@ -50,6 +50,9 @@ cp /n/holyscratch01/enos_lab/dkakkar/partisan /n/holyscratch01/enos_lab/$USER/pa
 ```
 - Load the partisan database from the dumps
 ```
+screen
+```
+```
 time pg_restore -j 8 -h localhost -p $port -d usvotersdb /n/holyscratch01/enos_lab/$user/partisan/usvotersdbcompressed.pgsql
 ```
 Takes about 64 min to restore the entire DB
