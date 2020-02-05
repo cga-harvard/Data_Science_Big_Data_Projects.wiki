@@ -9,6 +9,9 @@ vi /n/holyscratch01/enos_lab/dkakkar/partisan/knn.sql
 ```
 - Then run the knn script for the relevant state
 ```
+screen
+```
+```
 psql -h localhost -p $port -d usvotersdb -f /n/holyscratch01/enos_lab/dkakkar/partisan/knn.sql
 ```
 - Launch parallel PostGIS instances using the instructions here: https://github.com/cga-harvard/GIS_Apps_on_HPC/wiki/Parallelizing-PostGIS-on-FASRC
