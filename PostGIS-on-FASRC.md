@@ -13,7 +13,7 @@ mv /n/enos_lab/dkakkar/partisan/fasrc /n/home06/$user/fasrc/
 
 - Points to note:
 ```
-location of the database storage area: /n/holyscatch01/enos_lab/$USER/$SLURM_JOB_ID
+location of the database storage area: /n/holyscratch01/enos_lab/$USER/$SLURM_JOB_ID
 ```
 - Check boxes for ```Create DB``` and  check box ```Initialize the Database store```
 ```
