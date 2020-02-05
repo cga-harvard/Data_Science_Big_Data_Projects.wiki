@@ -2,7 +2,7 @@
   * Go to the app launch page
   * Change the location of the database storage area to a new folder: 
      ```
-     /n/holyscatch01/enos_lab/$USER/$SLURM_JOB_ID
+     /n/holyscratch01/enos_lab/$USER/$SLURM_JOB_ID
      ```
   * Check box: Initialize the Database store
   * Check box: Create DB (as we will restore the database from dumps)
