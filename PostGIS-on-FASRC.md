@@ -6,7 +6,7 @@ ssh user@login.rc.fas.harvard.edu
 ```
 - Copy folder fasrc from lab directory to your user directory:
 ```
-cp -r /n/enos_lab/dkakkar/partisan/fasrc /n/home06/$user/fasrc/
+cp -r /n/enos_lab/dkakkar/partisan/fasrc /n/home06/$user/
 ```
 - The apps in the personal ~/fasrc/dev/ folder will show up in the "Develop" menu and under "My Interactive Sessions" once you login to vdi.rc.fas.harvard.edu
 - You can launch the app, and upon successful start of the job, on the dashboard you will  get info on how to connect (see screenshots below)
