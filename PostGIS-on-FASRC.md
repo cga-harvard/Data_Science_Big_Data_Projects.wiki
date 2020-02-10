@@ -46,7 +46,7 @@ module load postgis
 ```
 - Copy the dumps to your user directory
 ```
-cp /n/holyscratch01/enos_lab/dkakkar/partisan /n/holyscratch01/enos_lab/$USER/partisan
+cp -r /n/holyscratch01/enos_lab/dkakkar/partisan /n/holyscratch01/enos_lab/$USER/partisan
 ```
 - Load the partisan database from the dumps
 ```
