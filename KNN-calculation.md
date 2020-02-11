@@ -5,6 +5,13 @@ ssh $node
 ```
 screen
 ```
+- Replace the name of state which you want to calculate in the script
+```
+vi /n/holyscratch01/enos_lab/dkakkar/partisan/knn.sql
+```
+```
+%s/$oldstate/newstate/g
+```
 - Run the knn script
 
 ```
