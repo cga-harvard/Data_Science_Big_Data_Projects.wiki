@@ -9,6 +9,15 @@ vi /n/holyscratch01/enos_lab/$user/partisan/import.sql
 ```
 - Run the import script
 ```
+ssh $databasenode
+```
+```
+screen
+```
+```
+module load postgis
+```
+```
 time psql -h localhost -p $port -d $database -f /n/holyscratch01/enos_lab/$user/partisan/import.sql
 ```
 - Export the database for future use
