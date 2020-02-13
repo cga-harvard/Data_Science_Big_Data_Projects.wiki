@@ -23,7 +23,7 @@ CREATE EXTENSION postgis;
 ```
 ```
 CREATE SCHEMA archive;
-
+```
 ```
 .\pg_restore.exe --host "localhost" --port "5432" --username "postgres" --no-acl --dbname "postgres" --verbose --schema "archive" "path/archive_backup_master"
 .\pg_restore.exe -U postgres -d postgres --section=pre-data --section=data -1 path/archive_backup_2010_06
