@@ -9,4 +9,6 @@
 /n/holyscatch01/cga/$USER/$SLURM_JOB_ID
 ```
 * Number of core: 2
-*Number of GPUs:1
+* Number of GPUs:1
+* Memory allocated: 16GB
+* TIme: 168:00:00 (7 days)
