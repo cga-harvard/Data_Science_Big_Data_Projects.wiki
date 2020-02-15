@@ -10,5 +10,5 @@
 ```
 * Number of core: 2
 * Number of GPUs:1
-* Memory allocated: 16GB
-* TIme: 168:00:00 (7 days)
+* Memory allocated: 16 GB
+* Time: 168:00:00 (7 days)
