@@ -5,5 +5,6 @@
 - Note:
 
 Change "location to map omnisci-storage" to:
-
+```
 /n/holyscatch01/cga/$USER/$SLURM_JOB_ID
+```
