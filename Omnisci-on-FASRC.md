@@ -12,3 +12,4 @@
 * Number of GPUs:1
 * Memory allocated: 16 GB
 * Time: 168:00:00 (7 days)
+* Partition: fas_gpu
