@@ -4,7 +4,9 @@
 
 - Note:
 
-Change "location to map omnisci-storage" to:
+* Change "location to map omnisci-storage" to:
 ```
 /n/holyscatch01/cga/$USER/$SLURM_JOB_ID
 ```
+* Number of core: 2
+*Number of GPUs:1
