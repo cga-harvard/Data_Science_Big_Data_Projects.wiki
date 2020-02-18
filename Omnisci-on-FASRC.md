@@ -8,6 +8,8 @@ ssh user@login.rc.fas.harvard.edu
 ```
 cp -r /n/cga/dkakkar/partisan/fasrc /n/home06/$user/
 ```
+- Connect to you VDI portal on FASRC, instructions here: https://docs.rc.fas.harvard.edu/kb/virtual-desktop/
+
 - Then go to https://vdi.rc.fas.harvard.edu/pun/sys/dashboard/admin/dev/products and Launch the app from there using the variables below:
 
 * Change "location to map omnisci-storage" to:
