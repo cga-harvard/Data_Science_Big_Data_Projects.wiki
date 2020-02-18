@@ -1,8 +1,4 @@
-![image](https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/images/OmniSci_1.png)
-![image](https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/images/Omnisci_2.png)
-![image](https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/images/Omnisci_3.png)
-
-Please follow the set of instruction below to launch PostGIS on FASRC:
+- Please follow the set of instruction below to launch Omnisci on FASRC:
 
 - Login to FASRC using the login: 
 ```
@@ -24,7 +20,11 @@ cp -r /n/cga/dkakkar/partisan/fasrc /n/home06/$user/
 * Time: 168:00:00 (7 days)
 * Partition: fas_gpu
 
- You can launch the app, and upon successful start of the job, on the dashboard you will  get info on how to connect (see screenshots below)
+ - You can launch the app, and upon successful start of the job, on the dashboard you will  get info on how to connect (see screenshots below)
+
+![image](https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/images/OmniSci_1.png)
+![image](https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/images/Omnisci_2.png)
+![image](https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/images/Omnisci_3.png)
 
 
 ### Importing GDEL
