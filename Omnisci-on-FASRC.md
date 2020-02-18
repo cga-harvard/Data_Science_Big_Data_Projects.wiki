@@ -11,7 +11,7 @@ cp -r /n/home06/dkakkar/fasrc /n/home06/$user/
 - Connect to you VDI portal on FASRC, instructions here: https://docs.rc.fas.harvard.edu/kb/virtual-desktop/
 
 - Then go to https://vdi.rc.fas.harvard.edu/pun/sys/dashboard/admin/dev/products and Launch the app from there using the variables below:
-
+```
 * Location to map omnisci-storage: /n/holyscratch01/cga/$USER/$SLURM_JOB_ID
 * Number of core: 2
 * Number of GPUs: 1
