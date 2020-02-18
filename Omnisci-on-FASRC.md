@@ -12,7 +12,8 @@ ssh user@login.rc.fas.harvard.edu
 ```
 cp -r /n/cga/dkakkar/partisan/fasrc /n/home06/$user/
 ```
-- The apps in the personal ~/fasrc/dev/ folder will show up in the "Develop" menu and under "My Interactive Sessions" once you login to vdi.rc.fas.harvard.edu
+- Then go to https://vdi.rc.fas.harvard.edu/pun/sys/dashboard/admin/dev/products and Launch the app from there
+
 - You can launch the app, and upon successful start of the job, on the dashboard you will  get info on how to connect (see screenshots below)
 
 - Note:
