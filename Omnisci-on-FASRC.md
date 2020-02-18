@@ -31,8 +31,7 @@ cp -r /n/cga/dkakkar/partisan/fasrc /n/home06/$user/
 - GDEL are actually tab delimited although they are named as .csv
 - Before import into Omnisci change the '.csv' extension to '.tsv' so that Omnisci reads them as tab delimited
 - There is no field name after import into Omnisci. The following fields are found are found on observation:
-
-- Column 2: Date
-- Column 53: Lat
-- Column 54:  Lon
-- Column 57: URL
+  - Column 2: Date
+  - Column 53: Lat
+  - Column 54:  Lon
+  - Column 57: URL
