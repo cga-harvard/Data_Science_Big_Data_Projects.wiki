@@ -27,7 +27,7 @@ cp -r /n/cga/dkakkar/partisan/fasrc /n/home06/$user/
 * Time: 168:00:00 (7 days)
 * Partition: fas_gpu
 
-* Importing GDEL
+# Importing GDEL
 - GDEL ate actually tab delimited although they are named as .csv
 - Before import into Omnisci change the '.csv' extension to '.tsv' so that Omnisci reads them as tab delimited
 - There is no field name after import into Omnisci.
