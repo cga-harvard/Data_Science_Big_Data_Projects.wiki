@@ -12,16 +12,14 @@ cp -r /n/home06/dkakkar/fasrc /n/home06/$user/
 
 - Then go to https://vdi.rc.fas.harvard.edu/pun/sys/dashboard/admin/dev/products and Launch the app from there using the variables below:
 
-* Change "location to map omnisci-storage" to:
-```
-/n/holyscratch01/cga/$USER/$SLURM_JOB_ID
-```
+* Location to map omnisci-storage: /n/holyscratch01/cga/$USER/$SLURM_JOB_ID
 * Number of core: 2
 * Number of GPUs: 1
 * Memory allocated: 16 GB
 * Time: 168:00:00 (7 days)
 * Partition: fas_gpu
 
+```
  - You can launch the app, and upon successful start of the job, on the dashboard you will  get info on how to connect (see screenshots below)
 
 ![image](https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/images/OmniSci_1.png)
