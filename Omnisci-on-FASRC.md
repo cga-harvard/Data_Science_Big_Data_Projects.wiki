@@ -12,11 +12,7 @@ ssh user@login.rc.fas.harvard.edu
 ```
 cp -r /n/cga/dkakkar/partisan/fasrc /n/home06/$user/
 ```
-- Then go to https://vdi.rc.fas.harvard.edu/pun/sys/dashboard/admin/dev/products and Launch the app from there
-
-- You can launch the app, and upon successful start of the job, on the dashboard you will  get info on how to connect (see screenshots below)
-
-- Note:
+- Then go to https://vdi.rc.fas.harvard.edu/pun/sys/dashboard/admin/dev/products and Launch the app from there using the variables below:
 
 * Change "location to map omnisci-storage" to:
 ```
@@ -27,6 +23,9 @@ cp -r /n/cga/dkakkar/partisan/fasrc /n/home06/$user/
 * Memory allocated: 16 GB
 * Time: 168:00:00 (7 days)
 * Partition: fas_gpu
+
+ You can launch the app, and upon successful start of the job, on the dashboard you will  get info on how to connect (see screenshots below)
+
 
 ### Importing GDEL
 - GDEL are actually tab delimited although they are named as .csv
