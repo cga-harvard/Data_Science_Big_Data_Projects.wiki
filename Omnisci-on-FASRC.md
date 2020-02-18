@@ -6,7 +6,7 @@ ssh user@login.rc.fas.harvard.edu
 ```
 - Copy folder fasrc from lab directory to your user directory:
 ```
-cp -r /n/cga/dkakkar/partisan/fasrc /n/home06/$user/
+cp -r /n/home06/dkakkar/fasrc /n/home06/$user/
 ```
 - Connect to you VDI portal on FASRC, instructions here: https://docs.rc.fas.harvard.edu/kb/virtual-desktop/
 
