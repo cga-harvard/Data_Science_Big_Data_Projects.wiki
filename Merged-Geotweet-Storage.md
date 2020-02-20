@@ -29,3 +29,8 @@ CREATE SCHEMA archive;
 .\pg_restore.exe -U postgres -d postgres --section=pre-data --section=data -1 path/archive_backup_2010_06
 .\pg_restore.exe -U postgres -d postgres --section=pre-data --section=data -1 path/archive_backup_2010_07
 ```
+
+-Query
+```
+SELECT * FROM archive.twitter WHERE ST_intersects(geom, ST_GeomFromText('POLYGON((5.96 49.57, 43.89 49.57, 43.89 29.25, 5.96 29.25, 5.96 49.57))', 4326)) and ST_GeometryType(geom)= 'ST_Point' and date between '2015-01-01'::timestamp and '2016-12-31'::timestamp and text ilike '%war%'
+```
