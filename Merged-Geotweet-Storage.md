@@ -36,9 +36,9 @@ CREATE SCHEMA archive
      AUTHORIZATION postgres;
 ```
 ```
-.\pg_restore.exe --host "localhost" --port "5432" --username "postgres" --no-acl --dbname "postgres" --verbose --schema "archive" "/n/cga/geotweets_merged/archive_backup_master"
-.\pg_restore.exe -U postgres -d postgres --section=pre-data --section=data -1 /n/cga/geotweets_merged/archive_backup_2010_06
-.\pg_restore.exe -U postgres -d postgres --section=pre-data --section=data -1 /n/cga/geotweets_merged/archive_backup_2010_07
+pg_restore --host localhost --port $port --username "postgres" --no-acl --dbname "postgres" --verbose --schema "archive" "/n/cga/geotweets_merged/archive_backup_master"
+pg_restore.exe -U postgres -d postgres --section=pre-data --section=data -1 /n/cga/geotweets_merged/archive_backup_2010_06
+pg_restore.exe -U postgres -d postgres --section=pre-data --section=data -1 /n/cga/geotweets_merged/archive_backup_2010_07
 ```
 
 -Query
