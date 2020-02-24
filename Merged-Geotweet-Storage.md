@@ -20,6 +20,7 @@ cd  /n/cga/geotweets_merged
 
 ```
 CREATE EXTENSION postgis;
+create user postgres superuser;
 CREATE DATABASE socialmedia
      WITH
      OWNER = postgres;
