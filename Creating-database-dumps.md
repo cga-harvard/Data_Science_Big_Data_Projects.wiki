@@ -1,7 +1,7 @@
 - Launch the Postgis app and create the database 
 - CSV schema should be as follows:
 ```
-id varchar(255), lat double precision, lon double precision, pid varchar(255), state varchar(255), grp varchar(255)
+Create table partisan (id varchar(255), lat double precision, lon double precision, pid varchar(255), state varchar(255), grp varchar(255));
 ```
 - Replace $location in the script with the location of your .csv 
 ```
