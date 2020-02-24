@@ -22,12 +22,7 @@ cd  /n/cga/geotweets_merged
 CREATE EXTENSION postgis;
 CREATE DATABASE socialmedia
      WITH
-     OWNER = postgres
-     ENCODING = 'UTF8'
-     LC_COLLATE = 'English_United States.1252'
-     LC_CTYPE = 'English_United States.1252'
-     TABLESPACE = pg_default
-     CONNECTION LIMIT = -1;
+     OWNER = postgres;
 
 ALTER DATABASE socialmedia
      SET search_path TO "$user", public, sde;
@@ -37,8 +32,8 @@ CREATE SCHEMA archive
 ```
 ```
 pg_restore --host localhost --port $port --username "postgres" --no-acl --dbname "postgres" --verbose --schema "archive" "/n/cga/geotweets_merged/archive_backup_master"
-pg_restore.exe -U postgres -d postgres --section=pre-data --section=data -1 /n/cga/geotweets_merged/archive_backup_2010_06
-pg_restore.exe -U postgres -d postgres --section=pre-data --section=data -1 /n/cga/geotweets_merged/archive_backup_2010_07
+pg_restore -U postgres -d postgres --section=pre-data --section=data -1 /n/cga/geotweets_merged/archive_backup_2010_06
+pg_restore -U postgres -d postgres --section=pre-data --section=data -1 /n/cga/geotweets_merged/archive_backup_2010_07
 ```
 
 -Query
