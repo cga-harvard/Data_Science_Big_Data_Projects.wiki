@@ -26,7 +26,7 @@ source activate omnisci
 
   * Click on session ID of your Omnisci session
   * Open output.log file
-  * Look for "Backend TCP" in the file and copy the port number from there`
+  * Look for "Backend TCP" in the file and copy the port number from there
 
 - After activating conda environment run the script using:
 ```
