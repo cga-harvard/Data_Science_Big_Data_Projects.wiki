@@ -1,11 +1,11 @@
-* Copying files and script to FASRC
+### Copying GDELT to FASRC
 
-- Copy all Gdelt files to a folder
-- Download Gdelt script from repo 
+- Copy all Gdelt files which need to be analysed to a folder on FASRC
 
-* Creating the Conda environment
 
-- Login to the node where Omnisci is running and give the following command on command line:
+### Creating the Conda environment
+
+- Login(ssh) to the node where Omnisci is running and give the following command on command line:
 ```
 module load Anaconda3/5.0.1-fasrc02
 ```
