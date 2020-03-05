@@ -24,9 +24,9 @@ source activate omnisci
 - Edit the script to give your folder path (containing gdelt files) and your Omnisci port information in the connection string
 - We will need the backend port information here. To find the backend port number follow the steps below:
 
-* * * Click on session ID of your Omnisci session
-* * * Open output.log file
-* * * Look for "Backend TCP" in the file and copy the port number from there`
+* * Click on session ID of your Omnisci session
+* * Open output.log file
+* * Look for "Backend TCP" in the file and copy the port number from there`
 
 - After activating conda environment run the script using:
 ```
