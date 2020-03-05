@@ -20,7 +20,7 @@ source activate omnisci
 
 ### Running the script:
 
-- Copy the script from /n/holyscratch01/cga/dkakkar/scripts/gdelt.py to your home directory
+- Copy the script from '/n/holyscratch01/cga/dkakkar/scripts/gdelt.py' to your home directory
 - Edit the script to give your folder path (containing gdelt files) and your Omnisci port information in the connection string
 - We will need the backend port information here. To find the backend port number follow the steps below:
 
