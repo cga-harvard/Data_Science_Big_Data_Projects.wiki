@@ -1,6 +1,6 @@
 ### Copying GDELT to FASRC
 
-- Copy all Gdelt files which need to be analysed to a folder on FASRC
+- Copy all Gdelt files which need to be analyzed to a folder on FASRC. Put unzipped CSV in the folder. For initially testing start with 1 month of unzipped CSV and 64GB of RAM.
 
 ### Creating the Conda environment
 
