@@ -64,4 +64,24 @@ copy (Select message_id,date,text,tags,tweet_lang,source,place, ST_AsText(geom) 
 ```
 module load Anaconda3/5.0.1-fasrc02
 ```
-- Create environment
+- Create environment, activate env and install libraries
+```
+conda create -n geotweets python=3.6
+```
+```
+source activate geotweets
+```
+```
+pip install pandas
+```
+```
+pip install geopandas
+```
+```
+pip install numpy
+```
+```
+pip install shapely
+```
+
+```
