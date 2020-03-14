@@ -9,13 +9,13 @@
 module load Anaconda3/5.0.1-fasrc02
 ```
 ```
-conda create -n omnisci python=3.6
+conda create -n gdelt python=3.6
 ```
 ```
 pip install pymapd
 ```
 ```
-source activate omnisci
+source activate gdelt
 ```
 
 ### Running the script:
