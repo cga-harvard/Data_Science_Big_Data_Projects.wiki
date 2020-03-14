@@ -56,4 +56,5 @@ psql -h localhost -p $port postgres
 ```
 - Export to CSV. This changes Geometry to WKT format which is very slow to do in PostGIS
 ```
+copy archive.twitter_2019_12 to '$path/twitter_2019_12.csv' DELIMITER '|' CSV HEADER;
 ```
