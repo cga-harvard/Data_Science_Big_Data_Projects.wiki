@@ -101,4 +101,6 @@ source activate gdelt (The one created while running gdelt)
 ```
 - Edit the script to include your file path
 - Run the script
+```
 python3 /n/holyscratch01/cga/dkakkar/scripts/geotweets_omnisci.py
+```
