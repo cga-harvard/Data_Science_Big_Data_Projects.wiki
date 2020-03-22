@@ -13,6 +13,8 @@ conda create -n gdelt python=3.6
 ```
 ```
 pip install pymapd
+pip install pandas
+pip install pyarrow
 ```
 ```
 source activate gdelt
