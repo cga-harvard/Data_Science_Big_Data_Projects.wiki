@@ -60,6 +60,7 @@ copy (Select message_id,date,text,tags,tweet_lang,source,place, ST_AsText(geom) 
 
 ```
 ### Running the script
+- ssh to Postgis compute node
 - Load Conda 
 ```
 module load Anaconda3/5.0.1-fasrc02
@@ -87,3 +88,14 @@ pip install shapely
 ```
 python3 /n/holyscratch01/cga/dkakkar/scripts/geotweets.py
 ```
+
+## Loading hourly CSVs to Omnisci
+- ssh to Omnisci compute node
+- Load Conda 
+```
+module load Anaconda3/5.0.1-fasrc02
+```
+```
+source activate omnisci
+```
+
