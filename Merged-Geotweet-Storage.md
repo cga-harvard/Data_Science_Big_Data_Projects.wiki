@@ -89,13 +89,16 @@ pip install shapely
 python3 /n/holyscratch01/cga/dkakkar/scripts/geotweets.py
 ```
 
-## Loading hourly CSVs to Omnisci
+### Loading hourly CSVs to Omnisci
+
 - ssh to Omnisci compute node
 - Load Conda 
 ```
 module load Anaconda3/5.0.1-fasrc02
 ```
 ```
-source activate omnisci
+source activate gdelt (The one created while running gdelt)
 ```
-
+- Edit the script to include your file path
+- Run the script
+python3 /n/holyscratch01/cga/dkakkar/scripts/geotweets_omnisci.py
