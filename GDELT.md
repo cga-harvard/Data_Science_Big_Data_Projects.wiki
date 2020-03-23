@@ -12,13 +12,14 @@ module load Anaconda3/5.0.1-fasrc02
 conda create -n gdelt python=3.6
 ```
 ```
+source activate gdelt
+```
+```
 pip install pymapd
 pip install pandas
 pip install pyarrow
 ```
-```
-source activate gdelt
-```
+
 
 ### Running the script:
 
