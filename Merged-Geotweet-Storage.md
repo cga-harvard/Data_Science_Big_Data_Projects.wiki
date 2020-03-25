@@ -99,7 +99,7 @@ module load Anaconda3/5.0.1-fasrc02
 ```
 source activate gdelt (The one created while running gdelt)
 ```
-- Edit the script to include your file path
+- Edit the script to include your file path and omnisci port just like gdelt script
 - Run the script
 ```
 python3 /n/holyscratch01/cga/dkakkar/scripts/geotweets_omnisci.py
