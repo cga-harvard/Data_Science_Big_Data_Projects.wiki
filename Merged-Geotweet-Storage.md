@@ -84,6 +84,9 @@ pip install numpy
 ```
 pip install shapely
 ```
+```
+pip install pymapd
+```
 - Change the input file name to your CSV and run the code
 ```
 python3 /n/holyscratch01/cga/dkakkar/scripts/geotweets.py
