@@ -93,7 +93,10 @@ python3 /n/holyscratch01/cga/dkakkar/scripts/geotweets.py
 ```
 
 ### Loading hourly CSVs to Omnisci
-
+- Activate screen
+```
+screen
+```
 - ssh to Omnisci compute node
 - Load Conda 
 ```
