@@ -1,0 +1,2 @@
+- Login to Omnisci compute node
+- Copy the script fro 
