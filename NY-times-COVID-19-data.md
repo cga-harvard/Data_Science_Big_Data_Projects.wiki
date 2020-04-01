@@ -11,6 +11,5 @@ source activate gdelt
 pip install wget
 ```
 ```
-```
-python3 nytimes.pu
+python3 nytimes.py
 ```
