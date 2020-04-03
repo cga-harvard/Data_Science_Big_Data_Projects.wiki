@@ -12,3 +12,5 @@ note that they purge data which is older than 90 days on that filesystem. Please
 /n/scratchlfs/cga and /n/scratchssdlfs/cga
 
 Refer to overview of storage options on FASRC for details: https://www.rc.fas.harvard.edu/resources/cluster-storage/
+
+Permissions: https://docs.rc.fas.harvard.edu/kb/unix-permissions/
