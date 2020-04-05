@@ -110,3 +110,11 @@ source activate geotweets
 ```
 python3 /n/holyscratch01/cga/dkakkar/scripts/geotweets_omnisci.py
 ```
+### Filter geotweets on country:
+
+```
+Create table USA as (SELECT * from omnisci_countries where sovereignt='United States of America');
+```
+```
+Create table US_geotweets AS (Select a.message_id, a.longitude,a.latitude from geotweets a, omnisci_countries b WHERE ST_Intersects(b.omnisci_geo,ST_SetSRID(ST_Point(a.longitude,a.latitude),4326)));
+```
