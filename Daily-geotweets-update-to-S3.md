@@ -1,6 +1,5 @@
 - Install AWS-CLI using instructions here: https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2-mac.html
-- Configure AWS-CLI using credentials in
-https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/rootkey.csv
+- Configure AWS-CLI using credentials sent on email
 ``` 
 aws-configure
 ```
