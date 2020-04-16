@@ -5,4 +5,3 @@
 Create table geotweets_fips AS (Select a.*,b.fips from geotweets a, omnisci_counties b WHERE ST_Intersects(b.omnisci_geo,ST_SetSRID(ST_Point(a.longitude,a.latitude),4326)));
 ```
 This creates a new table geotweets_fips which has county FIPS added to all geotweeets
--
