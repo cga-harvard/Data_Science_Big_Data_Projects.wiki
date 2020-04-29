@@ -123,3 +123,20 @@ source activate gdelt
 ```
 python3 /n/holyscratch01/cga/dkakkar/scripts/geotweets_omnisci_countries.py
 ```
+
+- Installing AWS CLI
+```
+[francescounpriv@boslogin03 francescounpriv]$ curl
+"https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
+% Total % Received % Xferd Average Speed Time Time Time Current
+Dload Upload Total Spent Left Speed
+100 31.2M 100 31.2M 0 0 82.2M 0 --:--:-- --:--:-- --:--:-- 82.1M
+[francescounpriv@boslogin03 francescounpriv]$ unzip awscliv2.zip > log-unzip
+[francescounpriv@boslogin03 francescounpriv]$ mkdir -p ~/PROGRAMS/{bin,aws}
+[francescounpriv@boslogin03 francescounpriv]$ ./aws/install --install-dir
+$HOME/PROGRAMS/aws --bin-dir $HOME/PROGRAMS/bin
+You can now run: /n/home14/francescounpriv/PROGRAMS/bin/aws --version
+[francescounpriv@boslogin03 francescounpriv]$ aws --version
+aws-cli/2.0.10 Python/3.7.3 Linux/3.10.0-957.12.1.el7.x86_64
+botocore/2.0.0dev14
+```
