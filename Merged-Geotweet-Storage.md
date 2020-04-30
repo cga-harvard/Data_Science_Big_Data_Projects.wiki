@@ -140,3 +140,21 @@ You can now run: /n/home14/francescounpriv/PROGRAMS/bin/aws --version
 aws-cli/2.0.10 Python/3.7.3 Linux/3.10.0-957.12.1.el7.x86_64
 botocore/2.0.0dev14
 ```
+
+- The dbname is "geotweet", and the credentials for accessing that are the
+username "geotweet" and the password stored in Devika home folder in the file
+~/.pgsql_passwd
+
+- One should be able to connect to that db from all the compute nodes, from login
+nodes and from your laptop while connected to the VPN
+
+- Here an example:
+```
+[dkakkar@boslogin02 ~]$ module load postgresql/12.2-fasrc01
+[dkakkar@boslogin02 ~]$ export PGPASSWORD=`cat .pgsql_passwd`
+[dkakkar@boslogin02 ~]$ psql --host=rcdb-research.rc.fas.harvard.edu
+--dbname=geotweet --username=geotweet
+psql (12.2, server 9.5.15)
+Type "help" for help.
+geotweet=> \q
+```
