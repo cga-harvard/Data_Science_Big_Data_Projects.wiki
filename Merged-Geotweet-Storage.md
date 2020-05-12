@@ -56,7 +56,7 @@ psql -h localhost -p $port postgres
 ```
 - Export to CSV. This changes Geometry to WKT format which is very slow to do in PostGIS
 ```
-copy (Select message_id,date,text,tags,tweet_lang,source,place, ST_AsText(geom) as geom,retweets,tweet_favorites,photo_url,quoted_status_id,user_id,user_name,user_location,followers,friends,user_favorites,status,user_lang,latitude,longitude,data_source from archive.twitter_2010_10) to '/n/holyscratch01/cga/dkakkar/data/test.csv' DELIMITER '|' CSV HEADER;
+copy (Select message_id,date,text,tags,tweet_lang,source,place, ST_AsText(geom) as geom,retweets,tweet_favorites,photo_url,quoted_status_id,user_id,user_name,user_location,followers,friends,user_favorites,status,user_lang,latitude,longitude,data_source from archive.twitter_2020_05) TO '/n/holyscratch01/cga/dkakkar/data/twitter_2020_05.csv' DELIMITER '|' CSV HEADER;
 
 ```
 ### Running the script
