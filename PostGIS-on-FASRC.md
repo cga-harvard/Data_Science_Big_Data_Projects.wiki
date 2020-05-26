@@ -68,3 +68,8 @@ psql -h localhost -p $j partisandb
 CREATE EXTENSION postgis;
 ```
 
+Loading shapefile:
+
+```
+shp2pgsql -I US_place_2010.shp US_place_2010 | psql -d usvotersdb -h localhost -p 9303
+```
