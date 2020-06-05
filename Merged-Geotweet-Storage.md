@@ -30,6 +30,8 @@ ALTER DATABASE socialmedia
 
 CREATE SCHEMA archive
      AUTHORIZATION postgres;
+create database crawler;
+create schema crawler;
 ```
 ```
 pg_restore --host localhost --port $port --username "postgres" --no-acl --dbname "postgres" --verbose --schema "archive" "/n/cga/geotweets_merged/archive_backup_master"
