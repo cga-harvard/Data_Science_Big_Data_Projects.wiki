@@ -161,3 +161,53 @@ psql (12.2, server 9.5.15)
 Type "help" for help.
 geotweet=> \q
 ```
+
+# PostGIS VM
+
+The VM is
+Name: cga-geotweets.rc.fas.harvard.edu
+Address 1: 10.242.121.78 cga-geotweets.rc.fas.harvard.edu
+
+You should be allowed to login via ssh from FASRC VPN Realm.
+
+The network is set to allow connection on port 5432 from
+- FASRC VPN Realm
+- Compute nodes in the cluster
+- Cluster login nodes
+
+Docker is installed. I assume you might prefer to use docker to run your
+service rather than installing packages. I pulled the images for postgres and
+postgis ( mainly to test that docker was working and that the connection to
+docker hub was working.
+In any case, if you prefer to use native rpm packages rather than docker please
+do so.
+
+You ( actually the members of cga_admins) should have login access and sudo
+access
+[root@cga-geotweets ~]# getent group srv-cga-geotweets-root
+srv-cga-geotweets-root:*:10514:dkakkar,thu,blewis,wguan
+[root@cga-geotweets ~]# getent group srv-cga-geotweets-pam
+srv-cga-geotweets-pam:*:10515:dkakkar,thu,blewis,wguan
+
+local storage is
+[root@cga-geotweets ~]# df -h
+Filesystem Size Used Avail Use% Mounted on
+devtmpfs 3.8G 0 3.8G 0% /dev
+tmpfs 3.9G 12K 3.9G 1% /dev/shm
+tmpfs 3.9G 17M 3.9G 1% /run
+tmpfs 3.9G 0 3.9G 0% /sys/fs/cgroup
+/dev/vda1 30G 3.5G 27G 12% /
+/dev/vdb 100G 33M 100G 1% /data
+
+the /data is an extra volume that you can use as storage location for your DB.
+Or if the data is small and want to keep in on the root volume feel free to do
+so.
+
+Please remember that puppet is there running and keeps enforcing basic
+settings. ( authentication, firewall, and other basic things ).
+We recommend that you leave it running, but If you don't want that, just issue
+the following command :
+
+$> puppet agent --disable
+$> systemctl stop puppet
+$> systemctl disable puppet
