@@ -1,1 +1,1 @@
-This is wiki page for the big data project on using GIS apps on Harvard's High Performance Cluster (HPC). To get started click [**here**](https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/Using%20FASRC%20CGA%20Geospatial%20Resources.pdf). More details are to the right.  
+This wiki is on accessing geospatial resources on Harvard's Computation Cluster. To get started click [**here**](https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/Using%20FASRC%20CGA%20Geospatial%20Resources.pdf). More details are to the right.  
