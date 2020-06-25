@@ -1,1 +1,1 @@
-This wiki is on accessing geospatial resources on Harvard's Computation Cluster. To get started click [**here**](https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/Using%20FASRC%20CGA%20Geospatial%20Resources.pdf). More details are to the right.  
+This wiki describes how to access geospatial resources on Harvard's Computation Cluster. To get started click [**here**](https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/Using%20FASRC%20CGA%20Geospatial%20Resources.pdf). More details are to the right.  
