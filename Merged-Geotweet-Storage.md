@@ -111,7 +111,7 @@ source activate geotweets
 - Edit the script to include your file path and omnisci port just like gdelt script
 - Run the script
 ```
-python3 /n/holyscratch01/cga/dkakkar/scripts/geotweets_omnisci.py
+python3 /n/holyscratch01/cga/dkakkar/scripts/geotweets_omnisci_geom.py
 ```
 ### Filter geotweets on country:
 
