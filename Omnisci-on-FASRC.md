@@ -14,6 +14,6 @@ ssh user@login.rc.fas.harvard.edu
 * Number of core: 2
 * Number of GPUs: 1
 * Memory allocated: 100 GB
-* Time: 08:00:00 (9 hours)
+* Time: 08:00:00 (8 hours)
 * Partition: gpu_test
 ```
