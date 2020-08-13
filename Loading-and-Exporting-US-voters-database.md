@@ -22,5 +22,5 @@ time psql -h localhost -p $port -d $database -f /n/holyscratch01/enos_lab/$user/
 ```
 - Export the database for future use
 ```
-pg_dump -x -h localhost -p $port -Fc $databasename > /n/holyscratch01/enos_lab/$user/partisan/$databasename.pgsql  
+pg_dump -O -x -h localhost -p $port -Fc $databasename > /n/holyscratch01/enos_lab/$user/partisan/$databasename.pgsql  
 ```
