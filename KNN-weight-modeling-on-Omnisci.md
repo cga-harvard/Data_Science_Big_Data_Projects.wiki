@@ -1,11 +1,13 @@
 - Launch Omnisci using:
 https://github.com/cga-harvard/GIS_Apps_on_HPC/wiki/Omnisci-on-FASRC or https://www.youtube.com/watch?v=TvqqikT_V58
+```
 Location to map omnisci-storage: /n/holyscratch01/$lab/$USER/$SLURM_JOB_ID
 Number of core: 2
 Number of GPUs: 1
 Memory allocated: 256 GB
-Time: 08:00:00 (8 hours)
+Time: 168:00:00 (8 hours)
 Partition: fas_gpu 
+```
 
 - 
 
