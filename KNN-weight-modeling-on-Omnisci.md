@@ -15,7 +15,7 @@ ssh -NL 7301:holygpu2c0701.rc.fas.harvard.edu:7301 dkakkar@login.rc.fas.harvard.
 ```
 Provide license to activate Omnisci Immerse
 
-- Copy KNN_modelling script from /n/holyscratch01/enos_lab/dkakkar/partisan
+- Copy KNN_modelling script from /n/holyscratch01/enos_lab/dkakkar/partisan/knn_model.py
 
 
 ```
