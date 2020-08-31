@@ -25,6 +25,12 @@ ssh holygpu2c0701.rc.fas.harvard.edu
 
 - Run the script
 ```
+module load Anaconda3/5.0.1-fasrc02
+```
+```
+source activate omnisci
+```
+```
 python3 knn_model.py
 ```
 
