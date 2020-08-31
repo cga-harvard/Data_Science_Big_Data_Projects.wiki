@@ -13,7 +13,7 @@ Partition: fas_gpu
 ```
 ssh -NL 7301:holygpu2c0701.rc.fas.harvard.edu:7301 dkakkar@login.rc.fas.harvard.edu
 ```
-Provide license to activate Omnisci Immerse
+Provide license to activate Omnisci Immerse and provide password: HyperInteractive
 
 - Copy KNN_modelling script from /n/holyscratch01/enos_lab/dkakkar/partisan/knn_model.py
 
