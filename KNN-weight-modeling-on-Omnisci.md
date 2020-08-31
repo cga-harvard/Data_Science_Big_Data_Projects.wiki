@@ -34,4 +34,6 @@ source activate omnisci
 python3 knn_model.py
 ```
 
+Refer here: https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/Using%20FASRC%20Geospatial%20Resources.pdf
+
 
