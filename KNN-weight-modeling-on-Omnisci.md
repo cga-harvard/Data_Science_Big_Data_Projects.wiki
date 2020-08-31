@@ -9,7 +9,14 @@ Time: 168:00:00 (8 hours)
 Partition: fas_gpu 
 ```
 
-- 
+- Connect to Immerse by providing in the terminal of your PC the tunnel parameters which appear on the connection screen for e.g:
+```
+ssh -NL 7301:holygpu2c0701.rc.fas.harvard.edu:7301 dkakkar@login.rc.fas.harvard.edu
+```
+Provide license to activate Omnisci Immerse
+
+- Copy KNN_modelling script from /n/holyscratch01/enos_lab/dkakkar/partisan
+
 
 ```
 SELECT source_id, AVG(dpost) as mean_d_post, AVG(rpost) as mean_r_post, SUM(dpost * 1/(1+dist))/SUM(1/(1+dist)) as wtd_d_post, SUM(rpost * 1/(1+dist))/SUM(1/(1+dist)) as wtd_r_post FROM knn_ri_new GROUP BY source_id;
