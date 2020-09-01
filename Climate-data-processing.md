@@ -1,4 +1,21 @@
 - Launch PostGIS on FASRC using: https://github.com/cga-harvard/GIS_Apps_on_HPC/wiki/PostGIS-on-FASRC
+Partition: Shared
+Memory:150 GB
+Time:168:00:00
+Number of cores:2
+location of database storage area: /n/holyscratch01/cga/jblossom/
+
+- Upload data to postgis for tmax for 1981-2019 using the below script:
+```
+screen
+```
+```
+ssh $postgisnode e.g ssh holy7c06609.rc.fas.harvard.edu
+```
+-Copy tmax.sh from /n/holyscratch01/cga/dkakkar/scripts/tmax.sh to your folder and run it using:
+```
+./tmax.sh
+```
 
 ```
 Create table addresses (Id character varying(255), longitude float, latitude float, start_date character varying(255), end_date character varying(255));
