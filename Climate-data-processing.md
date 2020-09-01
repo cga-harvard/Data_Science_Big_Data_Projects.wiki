@@ -1,9 +1,11 @@
 - Launch PostGIS on FASRC using: https://github.com/cga-harvard/GIS_Apps_on_HPC/wiki/PostGIS-on-FASRC
+```
 Partition: Shared
 Memory:150 GB
 Time:168:00:00
 Number of cores:2
 location of database storage area: /n/holyscratch01/cga/jblossom/
+```
 
 - Upload data to postgis for tmax for 1981-2019 using the below script:
 ```
