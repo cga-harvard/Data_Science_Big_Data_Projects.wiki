@@ -69,11 +69,27 @@ Update addresses set enddate=TO_DATE(end_date,'YYYYMMDD');
 ```
 SELECT REPLACE(REPLACE(filename, 'tmax', ''), '.bil', '') AS month,ST_VALUE(rast,ST_Transform(ST_SetSRID( ST_Point(-89.5244161525,34.5921262896), 4326), 4269)) as tmax from tmax1985 where rid IN (Select rid from tmax1985 where ST_Intersects(ST_Envelope(rast), ST_Transform(ST_SetSRID( ST_Point(-89.5244161525,34.5921262896), 4326), 4269)) = 't');
 ```
+---------------------------------------------
+```
+Create table tmaxunion as (Select  * from tmax1981
+UNION
+Select * from tmax1982);
+```
 ```
 Alter table tmaxunion add column filedate date;
 ```
 ```
 Update tmaxunion set filedate=TO_DATE(substring(filename,19,8),'YYYYMMDD');
+```
+
+```
+SELECT  a.id as id, b.filedate AS day, 
+ST_VALUE(b.rast, ST_Transform(ST_SetSRID( ST_Point(a.longitude, a.latitude), 4326), 4269)) as tmax 
+from addresses a 
+inner join tmaxunion b 
+ON
+ST_Intersects(ST_Envelope(b.rast), ST_Transform(ST_SetSRID( ST_Point(a.longitude, a.latitude), 4326), 4269)) = 't'
+AND startdate <= filedate AND enddate >= filedate;
 ```
 
 Reference: https://subscription.packtpub.com/book/application_development/9781788299329/1/ch01lvl1sec19/importing-multiple-rasters-at-a-time
