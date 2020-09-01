@@ -1,3 +1,4 @@
+## PostGIS
 - Launch PostGIS on FASRC using: https://github.com/cga-harvard/GIS_Apps_on_HPC/wiki/PostGIS-on-FASRC
 ```
 Partition: Shared
@@ -6,7 +7,7 @@ Time:168:00:00
 Number of cores:2
 location of database storage area: /n/holyscratch01/cga/jblossom/
 ```
-# BIL files
+## BIL files
 
 - Upload data to postgis for tmax for 1981-2019 using the below script:
 ```
@@ -38,7 +39,7 @@ screen -r
 psql -h localhost -p 7779 -d postgres -f union.sql
 ```
 
-# Address Files
+## Address Files
 
 - Upload the address CSV using command
 
@@ -56,7 +57,7 @@ screen
 ```
 psql -h localhost -p 7779 -d postgres -f address.sql
 ```
-# Querying
+## Querying
 
 ```
 SELECT  a.id as id, b.filedate AS day, 
