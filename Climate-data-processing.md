@@ -30,7 +30,7 @@ Create extension postgis;
 ```
 ./tmax.sh
 ```
-This will upload all tmax BIL as separate table for each year to PostGIS DB. It will take about 1.5 days to complete the upload. You can check the status using:
+This will upload all tmax BIL as separate table for each year to PostGIS DB. It will take about 1-2 days to complete the upload. You can check the status using:
 ```
 screen -r
 ```
