@@ -6,7 +6,7 @@ Time:168:00:00
 Number of cores:2
 location of database storage area: /n/holyscratch01/cga/jblossom/
 ```
-
+----------------Uploading BIL files---------------------------------
 - Upload data to postgis for tmax for 1981-2019 using the below script:
 ```
 screen
@@ -32,6 +32,12 @@ This will upload all tmax BIL as separate table for each year to PostGIS DB. It 
 ```
 screen -r
 ```
+- Union all BIL tables 
+```
+psql -h localhost -p 7779 -d postgres -f union.sql
+```
+
+-------------------------Address files-----------------------
 
 - Upload the address CSV using command
 
@@ -47,11 +53,8 @@ module load postgis
 ```
 psql -h localhost -p 7779 -d postgres -f address.sql
 ```
-- Union all BIL tables 
-```
-psql -h localhost -p 7779 -d postgres -f union.sql
-```
-- Query for all address
+
+-------------------- Querying-----------------
 
 ```
 SELECT  a.id as id, b.filedate AS day, 
