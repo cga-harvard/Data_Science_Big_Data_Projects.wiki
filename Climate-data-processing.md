@@ -18,6 +18,10 @@ ssh $postgisnode e.g ssh holy7c06609.rc.fas.harvard.edu
 ```
 ./tmax.sh
 ```
+This will upload all tmax BIL as separate table for each year to PostGIS DB. It will take about 1.5 days to complete the upload. You can check the status using:
+```
+screen -r
+```
 
 ```
 Create table addresses (Id character varying(255), longitude float, latitude float, start_date character varying(255), end_date character varying(255));
