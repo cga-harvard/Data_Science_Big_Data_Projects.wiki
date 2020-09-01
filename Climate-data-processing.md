@@ -47,22 +47,11 @@ module load postgis
 ```
 psql -h localhost -p 7779 -d postgres -f address.sql
 ```
-----------------------
+- Union all BIL tables 
 ```
-SELECT REPLACE(REPLACE(filename, 'tmax', ''), '.bil', '') AS month,ST_VALUE(rast,ST_Transform(ST_SetSRID( ST_Point(-89.5244161525,34.5921262896), 4326), 4269)) as tmax from tmax1985 where rid IN (Select rid from tmax1985 where ST_Intersects(ST_Envelope(rast), ST_Transform(ST_SetSRID( ST_Point(-89.5244161525,34.5921262896), 4326), 4269)) = 't');
+psql -h localhost -p 7779 -d postgres -f union.sql
 ```
----------------------------------------------
-```
-Create table tmaxunion as (Select  * from tmax1981
-UNION
-Select * from tmax1982);
-```
-```
-Alter table tmaxunion add column filedate date;
-```
-```
-Update tmaxunion set filedate=TO_DATE(substring(filename,19,8),'YYYYMMDD');
-```
+- Query for all address
 
 ```
 SELECT  a.id as id, b.filedate AS day, 
