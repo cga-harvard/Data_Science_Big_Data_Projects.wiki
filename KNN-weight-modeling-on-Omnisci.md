@@ -16,7 +16,12 @@ ssh -NL 7301:holygpu2c0701.rc.fas.harvard.edu:7301 dkakkar@login.rc.fas.harvard.
 Provide license to activate Omnisci Immerse and provide password: HyperInteractive
 
 - Copy KNN_modelling script from /n/holyscratch01/enos_lab/dkakkar/partisan/knn_model.py
-- Edit the script to change Omnisci port and location of your results files (.gz). The omnisci port here is the backend port by clicking on your Session ID and then output.log file and find BACKEND TCP PORT.
+- Edit the script to change Omnisci port and location of your results files (.gz). The results file should be in following schema:
+```
+source_id, neigbor_id, dist, dpost,rpost
+```
+
+ The omnisci port here is the backend port by clicking on your Session ID and then output.log file and find BACKEND TCP PORT.
 
 - ssh to omnisci node (find node from your vdi connection string):
 ```
