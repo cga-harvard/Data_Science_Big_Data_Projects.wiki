@@ -11,10 +11,20 @@ location of database storage area: /n/holyscratch01/cga/jblossom/
 ```
 screen
 ```
+- Connect to Postgis DB
 ```
 ssh $postgisnode e.g ssh holy7c06609.rc.fas.harvard.edu
 ```
--Copy tmax.sh from /n/holyscratch01/cga/dkakkar/scripts/tmax.sh to your folder and run it using:
+```
+psql -h localhost -p $port -d postgres
+```
+```
+Create extension postgis;
+```
+```
+\q
+```
+- Copy tmax.sh from /n/holyscratch01/cga/dkakkar/scripts/tmax.sh to your folder and run it from terminal using:
 ```
 ./tmax.sh
 ```
@@ -36,6 +46,8 @@ psql -h localhost -p $port -d postgres
 ```
 ```
 Create table addresses (Id character varying(255), longitude float, latitude float, start_date character varying(255), end_date character varying(255));
+```
+```
 copy addresses from '/n/holyscratch01/cga/dkakkar/data/BIL/Input_addresses.csv' (FORMAT csv, HEADER, DELIMITER ',');
 ```
 
