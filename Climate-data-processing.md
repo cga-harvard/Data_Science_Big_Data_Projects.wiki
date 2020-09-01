@@ -6,7 +6,8 @@ Time:168:00:00
 Number of cores:2
 location of database storage area: /n/holyscratch01/cga/jblossom/
 ```
-----------------Uploading BIL files---------------------------------
+# BIL files
+
 - Upload data to postgis for tmax for 1981-2019 using the below script:
 ```
 screen
@@ -37,7 +38,7 @@ screen -r
 psql -h localhost -p 7779 -d postgres -f union.sql
 ```
 
--------------------------Address files-----------------------
+# Address Files
 
 - Upload the address CSV using command
 
@@ -49,12 +50,13 @@ module load postgis
 ```
 
 - Copy the address CSV to table and edit the date fields
-
+```
+screen
+```
 ```
 psql -h localhost -p 7779 -d postgres -f address.sql
 ```
-
--------------------- Querying-----------------
+# Querying
 
 ```
 SELECT  a.id as id, b.filedate AS day, 
