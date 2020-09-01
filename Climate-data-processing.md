@@ -57,7 +57,7 @@ screen
 ```
 psql -h localhost -p 7779 -d postgres -f address.sql
 ```
-## Querying
+## Querying (~102 min)
 
 ```
 psql -h localhost -p 7779 -d postgres -f query.sql
