@@ -34,7 +34,7 @@ This will upload all tmax BIL as separate table for each year to PostGIS DB. It 
 ```
 screen -r
 ```
-- Union all BIL tables 
+- Union all BIL tables (~138 mins)
 ```
 psql -h localhost -p 7779 -d postgres -f union.sql
 ```
