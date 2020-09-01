@@ -60,13 +60,6 @@ psql -h localhost -p 7779 -d postgres -f address.sql
 ## Querying
 
 ```
-SELECT  a.id as id, b.filedate AS day, 
-ST_VALUE(b.rast, ST_Transform(ST_SetSRID( ST_Point(a.longitude, a.latitude), 4326), 4269)) as tmax 
-from addresses a 
-inner join tmaxunion b 
-ON
-ST_Intersects(ST_Envelope(b.rast), ST_Transform(ST_SetSRID( ST_Point(a.longitude, a.latitude), 4326), 4269)) = 't'
-AND startdate <= filedate AND enddate >= filedate;
+psql -h localhost -p 7779 -d postgres -f query.sql
 ```
 
-Reference: https://subscription.packtpub.com/book/application_development/9781788299329/1/ch01lvl1sec19/importing-multiple-rasters-at-a-time
