@@ -41,30 +41,12 @@ ssh $postgisnode e.g. ssh holy7c06609.rc.fas.harvard.edu
 ```
 module load postgis
 ```
-```
-psql -h localhost -p $port -d postgres
-```
 
 - Copy the address CSV to table and edit the date fields
-```
-Create table addresses (Id character varying(255), longitude float, latitude float, start_date character varying(255), end_date character varying(255));
-```
-```
-copy addresses from '/n/holyscratch01/cga/dkakkar/data/BIL/Input_addresses.csv' (FORMAT csv, HEADER, DELIMITER ',');
-```
-```
-Alter table addresses add column startdate date;
-```
-```
-Alter table addresses add column enddate date;
-```
-```
-Update addresses set startdate=TO_DATE(start_date,'YYYYMMDD');
-```
-```
-Update addresses set enddate=TO_DATE(end_date,'YYYYMMDD');
-```
 
+```
+psql -h localhost -p 7779 -d postgres -f address.sql
+```
 ----------------------
 ```
 SELECT REPLACE(REPLACE(filename, 'tmax', ''), '.bil', '') AS month,ST_VALUE(rast,ST_Transform(ST_SetSRID( ST_Point(-89.5244161525,34.5921262896), 4326), 4269)) as tmax from tmax1985 where rid IN (Select rid from tmax1985 where ST_Intersects(ST_Envelope(rast), ST_Transform(ST_SetSRID( ST_Point(-89.5244161525,34.5921262896), 4326), 4269)) = 't');
