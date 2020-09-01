@@ -33,6 +33,7 @@ source activate omnisci
 ```
 python3 knn_model.py
 ```
+- The output gzip file is in the same folder as the script, the name is same as input file
 
 Refer here: https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/Using%20FASRC%20Geospatial%20Resources.pdf
 
