@@ -63,3 +63,10 @@ psql -h localhost -p 7779 -d postgres -f address.sql
 psql -h localhost -p 7779 -d postgres -f query.sql
 ```
 
+- Calculations for other variables:
+
+Edit the corresponding scripts to replace old variable name by new name
+
+```
+:%s/$oldvariable/$newvariable/g
+```
