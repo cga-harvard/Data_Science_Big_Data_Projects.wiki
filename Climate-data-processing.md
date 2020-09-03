@@ -30,11 +30,11 @@ Create extension postgis;
 ```
 ./tmax.sh
 ```
-This will upload all tmax BIL as separate table for each year to PostGIS DB. It will take about 1-2 days to complete the upload. You can check the status using:
+This will upload all tmax BIL as separate table for each year to PostGIS DB. It will take about 1 day to complete the upload. You can check the status using:
 ```
 screen -r
 ```
-- Union all BIL tables (~138 mins)
+- Union all BIL tables (~2 hours)
 ```
 psql -h localhost -p 7779 -d postgres -f union.sql
 ```
@@ -57,7 +57,7 @@ screen
 ```
 psql -h localhost -p 7779 -d postgres -f address.sql
 ```
-## Querying (~102 min)
+## Querying (~1.5 hrs)
 
 ```
 psql -h localhost -p 7779 -d postgres -f query.sql
