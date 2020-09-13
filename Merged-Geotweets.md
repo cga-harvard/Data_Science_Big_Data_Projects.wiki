@@ -50,6 +50,7 @@ python2.7 /data/geotweets/scripts/restore_dumps.py
 rm -f /data/geotweets/input/tweets*
 ```
 The process is repeated everyday. If the workflow is not running then the workflow has to checked step by step to see what element is failing.
+
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
 
