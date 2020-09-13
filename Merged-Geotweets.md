@@ -9,7 +9,9 @@ geo_tweets_harvester.py: The harvester script to get hourly CSVs
 harvester_logging.py: Checks for the last hour CSVs and if not present then send email to restart the harvester
 restart.sh: Script to restart the harvester
 ```
-There is a cron job which runs harvester_logging.py every hour and checks if hourly CSVs are not created then automatically restart the harvester. Therefore, the harvester gets restarted automatically but if the auto restart fails then it could be started started using:
+There is a cron job which runs harvester_logging.py every hour and checks if hourly CSVs are not created then automatically restart the harvester.
+
+Therefore, the harvester gets restarted automatically but if the auto restart fails then it could be started started using:
 
 ```
 python2.7 /data/geotweets_cga/scripts/harvester_logging.py
@@ -47,8 +49,11 @@ python2.7 /data/geotweets/scripts/restore_dumps.py
 ```
 rm -f /data/geotweets/input/tweets*
 ```
+The process is repeated everyday. If the workflow is not running then the workflow has to checked step by step to see what element is failing.
+----------------------------------------------------------------------------------------------------------------------------------------------
 
 
+# Merged Geotweets
 
 
 One of the objective of the work is store the merged geotweets from Harvard and University of Salzburg tweet collection on this High Performance Cluster. This will not only make it available for other datascience projects but also enable high performance computing on it.
