@@ -1,14 +1,54 @@
-CGA Harvester:
+# CGA Harvester:
 
 The harvester runs on cga-geotweets.rc.fas.harvard.edu on FASRC. The scripts can be found under:
 ```
 /data/geotweets_cga/scripts
 ```
 ```
-geo_tweets_harvester.py: The harvester script do get hourly CSVs
-harvester_logging.py: Checks for the last hour CSv and if not present then send email to restart the harvester
+geo_tweets_harvester.py: The harvester script to get hourly CSVs
+harvester_logging.py: Checks for the last hour CSVs and if not present then send email to restart the harvester
 restart.sh: Script to restart the harvester
 ```
+There is a cron job which runs harvester_logging.py every hour and checks if hourly CSVs are not created then automatically restart the harvester. Therefore, the harvester gets restarted automatically but if the auto restart fails then it could be started started using:
+
+```
+python2.7 /data/geotweets_cga/scripts/harvester_logging.py
+```
+
+# Salzburg Harvester
+
+The harvester runs as a combination of workflow of the following cronjobs:
+
+- Copy the daily Salzburg PostGIS dump to the FASRC server
+```
+aws s3 cp s3://geotweets-merged /data/geotweets/daily --recursive
+```
+- Copies the file to another folder for backup
+```
+cp /data/geotweets/daily/tweets* /data/geotweets/daily_bck/
+```
+- Remove the file from original daily folder
+```
+rm /data/geotweets/daily/tweets*
+```
+- Remove original file from S3
+```
+aws s3 rm s3://geotweets-merged --recursive 
+```
+- Python script to restore the dump to PostGIS database
+```
+python2.7 /data/geotweets/scripts/restore_dumps.py
+```
+- Bash script to output the tweets to hourly compressed CSVs form PostGIS
+``` 
+/data/geotweets/scripts/geotweets.sh
+```
+- Removes dumps from the input folder
+```
+rm -f /data/geotweets/input/tweets*
+```
+
+
 
 
 One of the objective of the work is store the merged geotweets from Harvard and University of Salzburg tweet collection on this High Performance Cluster. This will not only make it available for other datascience projects but also enable high performance computing on it.
