@@ -1,3 +1,16 @@
+CGA Harvester:
+
+The harvester runs on cga-geotweets.rc.fas.harvard.edu on FASRC. The scripts can be found under:
+```
+/data/geotweets_cga/scripts
+```
+```
+geo_tweets_harvester.py: The harvester script do get hourly CSVs
+harvester_logging.py: Checks for the last hour CSv and if not present then send email to restart the harvester
+restart.sh: Script to restart the harvester
+```
+
+
 One of the objective of the work is store the merged geotweets from Harvard and University of Salzburg tweet collection on this High Performance Cluster. This will not only make it available for other datascience projects but also enable high performance computing on it.
 
 Please follow the instruction here to upload merged geotweets to Harvard HPC:
