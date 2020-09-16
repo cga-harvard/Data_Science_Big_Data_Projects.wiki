@@ -11,7 +11,9 @@ location of the database storage area: /n/holyscratch01/enos_lab/$USER/$SLURM_JO
 name for the database: usvotersdb
 ```
 ```
-location of the database storage area: /n/holyscatch01/enos_lab/$USER/$SLURM_JOB_ID
+location of the database storage area: 
+For Enos_lab: /n/holyscatch01/enos_lab/$USER/$SLURM_JOB_ID
+For CGA: /n/holyscatch01/cga/$USER/$SLURM_JOB_ID
 ```
 
 ![image](https://github.com/cga-harvard/GIS_Apps_on_HPC/blob/master/images/PostGIS_1.png)
