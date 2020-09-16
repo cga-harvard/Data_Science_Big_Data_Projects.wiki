@@ -18,6 +18,9 @@ screen
 ssh $postgisnode e.g ssh holy7c06609.rc.fas.harvard.edu
 ```
 ```
+module load postgis
+```
+```
 psql -h localhost -p $port -d postgres
 ```
 ```
