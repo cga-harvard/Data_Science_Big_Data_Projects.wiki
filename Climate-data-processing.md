@@ -81,3 +81,12 @@ RH =100*(EXP((17.625*tdmean)/(243.04+tdmean))/EXP((17.625*tmean)/(243.04+tmean))
 
 AH  = {6.112*EXP[(17.67*tmean)/(tmean +243.5)] * RH * 2.1674}/{273.15+ tmean}
 ```
+
+To calculate RH and AH use query_rh_ah.sql. After you have the results file for tdmean and tmean just edit the script to provide their correct location and then run it on command line using (your port value). Also replace the location of result file:
+
+```
+psql -h localhost -p 7779 -d postgres -f query_rh_ah.sql
+```
+
+This will result in a CSV with address_id, day, RH, AH 
+
