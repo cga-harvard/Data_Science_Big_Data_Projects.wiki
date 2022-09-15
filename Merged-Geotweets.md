@@ -36,6 +36,7 @@ CREATE SCHEMA archive
 create database crawler;
 create schema crawler;
 Create role passau;
+Create tablespace crawler_tablespace LOCATION /var/lib/pgsql/12/data;
 ```
 ```
 pg_restore --host localhost --port $port --username "postgres" --no-acl --dbname "postgres" --verbose --schema "archive" "/n/cga/geotweets_merged/archive_backup_master"
